@@ -1,0 +1,530 @@
+```css
+/* =========================
+   BODY
+========================= */
+
+body {
+
+  margin:0;
+  padding:0;
+
+  font-family:Arial,sans-serif;
+
+  color:#333;
+
+}
+
+/* =========================
+   CONTENEDOR PRINCIPAL
+========================= */
+
+.main-container {
+
+  background-image:
+    url('../assets/images/radiologia.jpg');
+
+  background-size:cover;
+
+  background-position:center;
+
+  background-repeat:no-repeat;
+
+  padding:4rem 2rem;
+
+}
+
+/* =========================
+   TÍTULO PRINCIPAL
+========================= */
+
+.titulo-equipos {
+
+  text-align:center;
+
+  font-size:2.5rem;
+
+  color:white;
+
+  text-shadow:
+    2px 2px 6px rgba(0,0,0,.7);
+
+  margin-bottom:2rem;
+
+}
+
+/* =========================
+   BUSCADOR
+========================= */
+
+.busqueda-equipos {
+
+  max-width:800px;
+
+  margin:auto;
+
+  padding:2rem 1rem;
+
+}
+
+.busqueda-equipos h2 {
+
+  text-align:center;
+
+  margin-bottom:1.5rem;
+
+  color:#ffffff;
+
+}
+
+#buscador {
+
+  width:100%;
+
+  padding:.8rem;
+
+  margin-bottom:2rem;
+
+  border:1px solid #ccc;
+
+  border-radius:8px;
+
+  font-size:1rem;
+
+  box-sizing:border-box;
+
+}
+
+/* =========================
+   ACORDEÓN
+========================= */
+
+.acordeon .item {
+
+  margin-bottom:1rem;
+
+  border:1px solid #ccc;
+
+  border-radius:10px;
+
+  overflow:hidden;
+
+}
+
+.btn-acordeon {
+
+  width:100%;
+
+  padding:1rem;
+
+  background:#007BFF;
+
+  color:white;
+
+  text-align:left;
+
+  font-size:1.1rem;
+
+  border:none;
+
+  cursor:pointer;
+
+  transition:
+    background .3s ease;
+
+}
+
+.btn-acordeon:hover {
+
+  background:#0056B3;
+
+}
+
+.submenu {
+
+  list-style:none;
+
+  padding:0;
+
+  margin:0;
+
+  background:#F5F5F5;
+
+  display:none;
+
+}
+
+.submenu.active {
+
+  display:block;
+
+}
+
+.submenu li {
+
+  border-top:1px solid #DDD;
+
+}
+
+.submenu li a {
+
+  display:block;
+
+  padding:.8rem 1rem;
+
+  color:#333;
+
+  text-decoration:none;
+
+  transition:
+    background .3s ease,
+    padding-left .3s ease;
+
+}
+
+.submenu li a:hover {
+
+  background:#D0E6FF;
+
+  padding-left:1.5rem;
+
+  color:#0056B3;
+
+  font-weight:500;
+
+  border-left:
+    4px solid #007BFF;
+
+}
+
+/* =========================
+   SECCIONES
+========================= */
+
+.equipos-section {
+
+  background:
+    rgba(255,255,255,.95);
+
+  padding:4rem 2rem;
+
+  border-radius:12px;
+
+  margin-bottom:2rem;
+
+  box-shadow:
+    0 5px 20px rgba(0,0,0,.1);
+
+}
+
+.equipos-section h2 {
+
+  text-align:center;
+
+  margin-bottom:2rem;
+
+}
+
+/* =========================
+   GRID
+========================= */
+
+.grid-equipos {
+
+  display:grid;
+
+  grid-template-columns:
+    repeat(
+      auto-fit,
+      minmax(280px,1fr)
+    );
+
+  gap:2rem;
+
+  padding:2rem;
+
+}
+
+/* =========================
+   TARJETAS
+========================= */
+
+.equipo-card {
+
+  background:white;
+
+  padding:1.5rem;
+
+  border-radius:12px;
+
+  text-align:center;
+
+  box-shadow:
+    0 4px 15px rgba(0,0,0,.1);
+
+  transition:
+    transform .3s ease,
+    box-shadow .3s ease;
+
+}
+
+.equipo-card:hover {
+
+  transform:
+    translateY(-10px);
+
+  box-shadow:
+    0 8px 20px rgba(0,0,0,.15);
+
+}
+
+.equipo-card img {
+
+  width:100%;
+
+  height:220px;
+
+  object-fit:cover;
+
+  border-radius:12px;
+
+}
+
+.equipo-card h3 {
+
+  margin-top:1rem;
+
+}
+
+.equipo-card p {
+
+  line-height:1.6;
+
+}
+
+/* =========================
+   BOTÓN
+========================= */
+
+.info-btn {
+
+  display:inline-block;
+
+  text-decoration:none;
+
+  background:#1976D2;
+
+  color:white;
+
+  padding:.8rem 1.5rem;
+
+  border-radius:25px;
+
+  margin-top:1rem;
+
+  transition:
+    background .3s ease;
+
+}
+
+.info-btn:hover {
+
+  background:#1257A1;
+
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media screen and (max-width:768px) {
+
+  .main-container {
+
+    padding:2rem 1rem;
+
+  }
+
+  .titulo-equipos {
+
+    font-size:2rem;
+
+  }
+
+  .equipos-section {
+
+    padding:2rem 1rem;
+
+  }
+
+  .grid-equipos {
+
+    grid-template-columns:1fr;
+
+    padding:1rem;
+
+  }
+
+  .btn-acordeon {
+
+    font-size:1rem;
+
+    padding:.8rem;
+
+  }
+
+  #buscador {
+
+    font-size:.95rem;
+
+  }
+
+}
+
+/* =========================
+   SCROLL REVEAL
+========================= */
+
+.reveal {
+
+  opacity:0;
+
+  transform:
+    translateY(60px);
+
+  transition:
+    opacity .9s ease,
+    transform .9s ease;
+
+}
+
+.reveal.active {
+
+  opacity:1;
+
+  transform:
+    translateY(0);
+
+}
+
+/* =========================
+   DARK MODE
+========================= */
+
+body.dark-mode {
+
+  background:#121212;
+
+  color:#F5F5F5;
+
+}
+
+body.dark-mode #buscador {
+
+  background:#1E1E1E;
+
+  color:#FFFFFF;
+
+  border:1px solid #444;
+
+}
+
+body.dark-mode #buscador::placeholder {
+
+  color:#AAAAAA;
+
+}
+
+body.dark-mode .acordeon .item {
+
+  border:1px solid #444;
+
+}
+
+body.dark-mode .btn-acordeon {
+
+  background:#1565C0;
+
+}
+
+body.dark-mode .btn-acordeon:hover {
+
+  background:#0D47A1;
+
+}
+
+body.dark-mode .submenu {
+
+  background:#1E1E1E;
+
+}
+
+body.dark-mode .submenu li {
+
+  border-top:
+    1px solid #333;
+
+}
+
+body.dark-mode .submenu li a {
+
+  color:#DDDDDD;
+
+}
+
+body.dark-mode .submenu li a:hover {
+
+  background:#263238;
+
+  color:#4FC3F7;
+
+  border-left:
+    4px solid #4FC3F7;
+
+}
+
+body.dark-mode .equipos-section {
+
+  background:
+    rgba(30,30,30,.96);
+
+  color:#F5F5F5;
+
+}
+
+body.dark-mode .equipo-card {
+
+  background:#1E1E1E;
+
+  color:#FFFFFF;
+
+  border:1px solid #333;
+
+}
+
+body.dark-mode .equipo-card p {
+
+  color:#DDDDDD;
+
+}
+
+body.dark-mode .equipo-card:hover {
+
+  box-shadow:
+    0 10px 25px
+    rgba(0,0,0,.35);
+
+}
+
+body.dark-mode .info-btn {
+
+  background:#4FC3F7;
+
+  color:#0A2A43;
+
+}
+
+body.dark-mode .info-btn:hover {
+
+  background:#29B6F6;
+
+}

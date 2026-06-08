@@ -1,0 +1,325 @@
+/* =========================
+   FOOTER GENERAL
+========================= */
+
+.footer {
+
+  background:#0A2A43;
+
+  color:#F0F0F0;
+
+  padding:4rem 2rem 2rem;
+
+  font-family:'Segoe UI',sans-serif;
+
+}
+
+/* =========================
+   CONTENEDOR
+========================= */
+
+.footer-container {
+
+  max-width:1200px;
+
+  margin:0 auto;
+
+  display:flex;
+
+  flex-wrap:wrap;
+
+  justify-content:space-between;
+
+  gap:3rem;
+
+}
+
+/* =========================
+   COLUMNAS
+========================= */
+
+.footer-column {
+
+  flex:1 1 220px;
+
+}
+
+/* =========================
+   LOGO
+========================= */
+
+.logo-column {
+
+  max-width:260px;
+
+}
+
+.footer-logo {
+
+  width:110px;
+
+  margin-bottom:1rem;
+
+  border-radius:8px;
+
+  box-shadow:
+    0 4px 10px rgba(0,0,0,.2);
+
+}
+
+.footer-slogan {
+
+  font-size:.95rem;
+
+  line-height:1.6;
+
+  color:#B0C4DE;
+
+}
+
+/* =========================
+   TÍTULOS
+========================= */
+
+.footer-column h3 {
+
+  margin-bottom:1rem;
+
+  font-size:1.1rem;
+
+  color:#FFFFFF;
+
+}
+
+/* =========================
+   LISTAS
+========================= */
+
+.footer-column ul {
+
+  list-style:none;
+
+  padding:0;
+
+  margin:0;
+
+}
+
+.footer-column li {
+
+  margin-bottom:.8rem;
+
+}
+
+/* =========================
+   ENLACES
+========================= */
+
+.footer-column a {
+
+  color:#F0F0F0;
+
+  text-decoration:none;
+
+  font-size:.95rem;
+
+  transition:
+    color .3s ease,
+    padding-left .3s ease;
+
+}
+
+.footer-column a:hover {
+
+  color:#4FC3F7;
+
+  padding-left:5px;
+
+}
+
+/* =========================
+   FOOTER INFERIOR
+========================= */
+
+.footer-bottom {
+
+  margin-top:3rem;
+
+  padding-top:1.5rem;
+
+  border-top:
+    1px solid rgba(255,255,255,.1);
+
+  text-align:center;
+
+  font-size:.9rem;
+
+  color:#A0A0A0;
+
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width:768px){
+
+  .footer {
+
+    padding:3rem 1.5rem 2rem;
+
+  }
+
+  .footer-container {
+
+    flex-direction:column;
+
+    align-items:center;
+
+    text-align:center;
+
+  }
+
+  .footer-column {
+
+    width:100%;
+
+    max-width:350px;
+
+  }
+
+  .logo-column {
+
+    max-width:100%;
+
+  }
+
+  .footer-logo {
+
+    margin:0 auto 1rem;
+
+  }
+
+}
+
+/* =========================
+   SCROLL TOP BUTTON
+========================= */
+
+#scrollTopBtn {
+
+  position:fixed;
+
+  bottom:25px;
+
+  right:25px;
+
+  width:50px;
+
+  height:50px;
+
+  border:none;
+
+  border-radius:50%;
+
+  background:#003366;
+
+  color:white;
+
+  font-size:1.5rem;
+
+  cursor:pointer;
+
+  box-shadow:
+    0 4px 12px rgba(0,0,0,.25);
+
+  display:none;
+
+  z-index:9999;
+
+  transition:
+    opacity .3s ease,
+    transform .3s ease,
+    background .3s ease;
+
+}
+
+#scrollTopBtn.show {
+
+  display:block;
+
+}
+
+#scrollTopBtn:hover {
+
+  background:#1E88E5;
+
+  transform:
+    translateY(-4px);
+
+}
+
+/* =========================
+   DARK MODE FOOTER
+========================= */
+
+body.dark-mode .footer {
+
+  background:#101820;
+
+  border-top:
+    1px solid #222;
+
+}
+
+body.dark-mode .footer-column h3 {
+
+  color:#4FC3F7;
+
+}
+
+body.dark-mode .footer-slogan {
+
+  color:#CCCCCC;
+
+}
+
+body.dark-mode .footer-column a {
+
+  color:#E0E0E0;
+
+}
+
+body.dark-mode .footer-column a:hover {
+
+  color:#4FC3F7;
+
+}
+
+body.dark-mode .footer-bottom {
+
+  color:#999999;
+
+  border-top:
+    1px solid #333;
+
+}
+
+/* SCROLL BUTTON */
+
+body.dark-mode #scrollTopBtn {
+
+  background:#1E1E1E;
+
+  border:
+    1px solid #333;
+
+}
+
+body.dark-mode #scrollTopBtn:hover {
+
+  background:#4FC3F7;
+
+  color:#0A2A43;
+
+}

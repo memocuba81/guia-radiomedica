@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Equipos Médicos | Guía RadioMédica</title>
+
+     <!-- FAVICON -->
+  <link
+    rel="icon"
+    type="image/png"
+    href="assets/logos/logo-radiomedica.png"
+  >
+
+      <meta
+  name="description"
+  content="Información sobre equipos de imagen médica, resonancia magnética, TAC, ecografía y medicina nuclear."
+>
+
+<meta
+  name="keywords"
+  content="
+  radioterapia,
+  medicina nuclear,
+  imagen médica,
+  radiología,
+  TAC,
+  resonancia magnética,
+  PET-CT,
+  tratamientos oncológicos,
+  cáncer,
+  diagnóstico por imagen,
+  Guía RadioMédica
+">
+
+<meta
+  property="og:title"
+  content="Guía RadioMédica"
+>
+
+<meta
+  property="og:description"
+  content="Portal educativo sobre radioterapia, medicina nuclear, imagen médica y tratamientos oncológicos."
+>
+
+<meta
+  property="og:image"
+  content="assets/logos/logo-radiomedica.png"
+>
+
+<meta
+  property="og:type"
+  content="website"
+>
+
+
+    <link rel="stylesheet" href="css/equipos.css">
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/footer.css">
+</head>
+<body>
+
+    <!-- Contenedor de NAVBAR -->
+  <div id="navbar-placeholder"></div>
+
+    <!-- CONTENEDOR PRINCIPAL -->
+    <main class="main-container">
+        <h1
+            class="titulo-equipos reveal"
+            data-translate="equipos_titulo"
+        >
+
+                Equipos Médicos en Radiología y Medicina Nuclear
+
+        </h1>
+
+        <!-- SECCIÓN BUSCADOR -->
+        <section class="busqueda-equipos reveal">
+
+  <h2
+    data-translate="equipos_explora"
+  >
+
+    Explora los Equipos Médicos
+
+  </h2>
+
+  <input
+    type="text"
+    id="buscador"
+    data-translate-placeholder="equipos_buscar"
+    placeholder="Buscar un equipo..."
+  >
+
+  <div class="acordeon">
+
+    <!-- ITEM 1 -->
+
+    <div class="item">
+
+      <button
+        class="btn-acordeon"
+        data-translate="equipos_radio"
+      >
+
+        Radioterapia
+
+      </button>
+
+      <ul class="submenu">
+
+        <li>
+          <a href="https://es.wikipedia.org/wiki/Acelerador_lineal" target="_blank">
+            Acelerador Lineal
+          </a>
+        </li>
+
+        <li>
+          <a href="https://es.wikipedia.org/wiki/Braquiterapia" target="_blank">
+            Braquiterapia
+          </a>
+        </li>
+
+      </ul>
+
+    </div>
+
+    <!-- ITEM 2 -->
+
+    <div class="item">
+
+      <button
+        class="btn-acordeon"
+        data-translate="equipos_imagen"
+      >
+
+        Imagen Médica
+
+      </button>
+
+      <ul class="submenu">
+
+        <li>
+          <a href="https://es.wikipedia.org/wiki/Imagen_por_resonancia_magn%C3%A9tica" target="_blank">
+            Resonancia Magnética
+          </a>
+        </li>
+
+        <li>
+          <a href="https://es.wikipedia.org/wiki/Tomograf%C3%ADa_computarizada" target="_blank">
+            TAC
+          </a>
+        </li>
+
+      </ul>
+
+    </div>
+
+    <!-- ITEM 3 -->
+
+    <div class="item">
+
+      <button
+        class="btn-acordeon"
+        data-translate="equipos_nuclear"
+      >
+
+        Medicina Nuclear
+
+      </button>
+
+      <ul class="submenu">
+
+        <li>
+          <a href="https://es.wikipedia.org/wiki/C%C3%A1mara_gamma" target="_blank">
+            Gamma Cámara
+          </a>
+        </li>
+
+        <li>
+          <a href="https://es.wikipedia.org/wiki/Tomograf%C3%ADa_por_emisi%C3%B3n_de_positrones" target="_blank">
+            PET-CT
+          </a>
+        </li>
+
+      </ul>
+
+    </div>
+
+  </div>
+
+</section>
+
+    <!-- SECCIÓN RADIOTERAPIA -->
+
+<section class="equipos-section">
+
+  <h2
+    class="reveal"
+    data-translate="equipos_radio"
+  >
+
+    Radioterapia
+
+  </h2>
+
+  <div class="grid-equipos">
+
+    <div class="equipo-card reveal">
+
+      <img
+        src="assets/images/radioterapia.jpg"
+        alt="Acelerador Lineal"
+      >
+
+      <h3
+        data-translate="acelerador_titulo"
+      >
+
+        Acelerador Lineal
+
+      </h3>
+
+      <p
+        data-translate="acelerador_desc"
+      >
+
+        Utilizado para tratamientos
+        de radioterapia de alta precisión.
+
+      </p>
+
+      <a
+        href="https://es.wikipedia.org/wiki/Acelerador_lineal_médico"
+        target="_blank"
+        class="info-btn"
+        data-translate="mas_info"
+      >
+
+        Más Información
+
+      </a>
+
+    </div>
+
+    <div class="equipo-card reveal">
+
+      <img
+        src="assets/images/braquiterapia.jpg"
+        alt="Sistema Braquiterapia"
+      >
+
+      <h3
+        data-translate="braqui_titulo"
+      >
+
+        Sistema de Braquiterapia
+
+      </h3>
+
+      <p
+        data-translate="braqui_desc"
+      >
+
+        Permite administrar radiación
+        interna para tumores específicos.
+
+      </p>
+
+      <a
+        href="https://es.wikipedia.org/wiki/Braquiterapia"
+        target="_blank"
+        class="info-btn"
+        data-translate="mas_info"
+      >
+
+        Más Información
+
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- SECCIÓN IMAGEN MÉDICA -->
+
+<section class="equipos-section">
+
+  <h2
+    class="reveal"
+    data-translate="equipos_imagen"
+  >
+
+    Imagen Médica
+
+  </h2>
+
+  <div class="grid-equipos">
+
+    <div class="equipo-card reveal">
+
+      <img
+        src="assets/images/resonancia.jpg"
+        alt="Resonancia Magnética"
+      >
+
+      <h3
+        data-translate="rm_titulo"
+      >
+
+        Resonancia Magnética
+
+      </h3>
+
+      <p
+        data-translate="rm_desc"
+      >
+
+        Genera imágenes detalladas
+        mediante campos magnéticos.
+
+      </p>
+
+      <a
+        href="https://es.wikipedia.org/wiki/Imagen_por_resonancia_magn%C3%A9tica"
+        target="_blank"
+        class="info-btn"
+        data-translate="mas_info"
+      >
+
+        Más Información
+
+      </a>
+
+    </div>
+
+    <div class="equipo-card reveal">
+
+      <img
+        src="assets/images/tac.jpg"
+        alt="Tomografía Computarizada"
+      >
+
+      <h3
+        data-translate="tac_titulo"
+      >
+
+        Tomografía Computarizada (TAC)
+
+      </h3>
+
+      <p
+        data-translate="tac_desc"
+      >
+
+        Permite obtener imágenes
+        3D del cuerpo humano.
+
+      </p>
+
+      <a
+        href="https://es.wikipedia.org/wiki/Tomograf%C3%ADa_computarizada"
+        target="_blank"
+        class="info-btn"
+        data-translate="mas_info"
+      >
+
+        Más Información
+
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- SECCIÓN MEDICINA NUCLEAR -->
+
+<section class="equipos-section">
+
+  <h2
+    class="reveal"
+    data-translate="equipos_nuclear"
+  >
+
+    Medicina Nuclear
+
+  </h2>
+
+  <div class="grid-equipos">
+
+    <div class="equipo-card reveal">
+
+      <img
+        src="assets/images/medicina-nuclear.jpg"
+        alt="Gamma Cámara"
+      >
+
+      <h3
+        data-translate="gamma_titulo"
+      >
+
+        Gamma Cámara
+
+      </h3>
+
+      <p
+        data-translate="gamma_desc"
+      >
+
+        Detecta radiación emitida
+        por radioisótopos.
+
+      </p>
+
+      <a
+        href="https://es.wikipedia.org/wiki/Gamma_cámara"
+        target="_blank"
+        class="info-btn"
+        data-translate="mas_info"
+      >
+
+        Más Información
+
+      </a>
+
+    </div>
+
+    <div class="equipo-card reveal">
+
+      <img
+        src="assets/images/pet-tc.jfif"
+        alt="PET-CT"
+      >
+
+      <h3
+        data-translate="pet_titulo"
+      >
+
+        PET-CT
+
+      </h3>
+
+      <p
+        data-translate="pet_desc"
+      >
+
+        Combina tomografía
+        y emisión de positrones.
+
+      </p>
+
+      <a
+        href="https://es.wikipedia.org/wiki/Tomografía_por_emisión_de_positrones"
+        target="_blank"
+        class="info-btn"
+        data-translate="mas_info"
+      >
+
+        Más Información
+
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+</main>
+
+    <!-- BOTÓN SUBIR -->
+<button id="scrollTopBtn">
+
+  ↑
+
+</button>
+
+    <!-- Contenedor de FOOTER -->
+  <div id="footer-placeholder"></div>
+
+    <script src="js/script.js"></script>
+    <script src="js/equipos.js"></script>
+    <script src="js/language.js"></script>
+
+</body>
+</html>

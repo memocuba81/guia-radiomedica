@@ -1,0 +1,398 @@
+```css
+/* =========================
+   SCROLL SUAVE GLOBAL
+========================= */
+
+html {
+
+  scroll-behavior:smooth;
+
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+
+  display:flex;
+
+  justify-content:space-between;
+
+  align-items:center;
+
+  flex-wrap:wrap;
+
+  background:#003366;
+
+  padding:.8rem 1.5rem;
+
+  color:white;
+
+}
+
+/* =========================
+   LOGO
+========================= */
+
+.logo {
+
+  display:flex;
+
+  align-items:center;
+
+}
+
+.logo img {
+
+  width:45px;
+
+  height:45px;
+
+  object-fit:cover;
+
+  border-radius:5px;
+
+  margin-right:10px;
+
+}
+
+.site-name {
+
+  font-size:1.2rem;
+
+  font-weight:bold;
+
+}
+
+/* =========================
+   ENLACES
+========================= */
+
+.nav-links-container {
+
+  flex-grow:1;
+
+  display:flex;
+
+  justify-content:center;
+
+}
+
+.nav-links {
+
+  display:flex;
+
+  gap:20px;
+
+}
+
+.nav-links a {
+
+  position:relative;
+
+  color:white;
+
+  text-decoration:none;
+
+  font-size:1rem;
+
+  padding:8px 0;
+
+  transition:
+    color .3s ease;
+
+}
+
+/* LÍNEA */
+
+.nav-links a::after {
+
+  content:"";
+
+  position:absolute;
+
+  left:0;
+
+  bottom:-4px;
+
+  width:0%;
+
+  height:2px;
+
+  background:#4FC3F7;
+
+  transition:
+    width .3s ease;
+
+}
+
+.nav-links a:hover {
+
+  color:#4FC3F7;
+
+}
+
+.nav-links a:hover::after {
+
+  width:100%;
+
+}
+
+/* ACTIVO */
+
+.nav-links a.active {
+
+  color:#4FC3F7;
+
+  font-weight:bold;
+
+}
+
+.nav-links a.active::after {
+
+  width:100%;
+
+}
+
+/* =========================
+   IDIOMAS
+========================= */
+
+.lang-selector {
+
+  position:relative;
+
+}
+
+.lang-toggle {
+
+  background:none;
+
+  border:none;
+
+  color:white;
+
+  cursor:pointer;
+
+  font-size:1rem;
+
+}
+
+.lang-menu {
+
+  position:absolute;
+
+  top:120%;
+
+  right:0;
+
+  display:none;
+
+  flex-direction:column;
+
+  min-width:140px;
+
+  overflow:hidden;
+
+  border-radius:8px;
+
+  background:#00509E;
+
+  z-index:1000;
+
+}
+
+.lang-menu.active {
+
+  display:flex;
+
+}
+
+.language {
+
+  background:none;
+
+  border:none;
+
+  width:100%;
+
+  text-align:left;
+
+  padding:.7rem 1rem;
+
+  color:white;
+
+  cursor:pointer;
+
+  font-size:.95rem;
+
+  transition:
+    background .3s ease;
+
+}
+
+.language:hover {
+
+  background:#007ACC;
+
+}
+
+/* =========================
+   HAMBURGUESA
+========================= */
+
+.hamburger {
+
+  display:none;
+
+  font-size:1.8rem;
+
+  cursor:pointer;
+
+}
+
+/* =========================
+   DARK BUTTON
+========================= */
+
+.theme-btn {
+
+  background:transparent;
+
+  border:2px solid #4FC3F7;
+
+  color:white;
+
+  font-size:1rem;
+
+  cursor:pointer;
+
+  padding:8px 12px;
+
+  border-radius:10px;
+
+  margin-right:15px;
+
+  transition:
+    background .3s ease,
+    transform .3s ease,
+    color .3s ease;
+
+}
+
+.theme-btn:hover {
+
+  background:#4FC3F7;
+
+  color:#0A2A43;
+
+  transform:
+    scale(1.08);
+
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media screen and (max-width:768px){
+
+  .navbar {
+
+    align-items:flex-start;
+
+  }
+
+  .hamburger {
+
+    display:block;
+
+  }
+
+  .nav-links-container {
+
+    width:100%;
+
+  }
+
+  .nav-links {
+
+    display:none;
+
+    flex-direction:column;
+
+    width:100%;
+
+    margin-top:1rem;
+
+    background:#003366;
+
+  }
+
+  .nav-links.active {
+
+    display:flex;
+
+  }
+
+  .nav-links a {
+
+    padding:.8rem 0;
+
+  }
+
+}
+
+/* =========================
+   DARK MODE NAVBAR
+========================= */
+
+body.dark-mode .navbar {
+
+  background:#101820;
+
+  border-bottom:
+    1px solid #222;
+
+}
+
+body.dark-mode .nav-links a {
+
+  color:#F5F5F5;
+
+}
+
+body.dark-mode .nav-links a:hover {
+
+  color:#4FC3F7;
+
+}
+
+body.dark-mode .nav-links {
+
+  background:#101820;
+
+}
+
+body.dark-mode .lang-menu {
+
+  background:#1E1E1E;
+
+  border:
+    1px solid #333;
+
+}
+
+body.dark-mode .language:hover {
+
+  background:#263238;
+
+}
+
+body.dark-mode .theme-btn {
+
+  border-color:#4FC3F7;
+
+}
+```

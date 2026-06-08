@@ -1,0 +1,611 @@
+/* =========================
+   SECCIÓN PRINCIPAL
+========================= */
+
+.inicio-section {
+  position: relative;
+  min-height: 100vh;
+  color: #ffffff;
+  text-align: center;
+  overflow: hidden;
+}
+
+/* =========================
+   FONDO
+========================= */
+
+.inicio-background {
+  position: absolute;
+  inset: 0;
+
+  background-image: url("../assets/images/radiologia.jpg");
+  background-size: cover;
+  background-position: center;
+
+  filter: brightness(0.8);
+
+  z-index: -1;
+}
+
+/* =========================
+   OVERLAY
+========================= */
+
+.inicio-overlay {
+  min-height: 100vh;
+
+  background-color: rgba(0, 0, 0, 0.55);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 4rem 2rem;
+}
+
+/* =========================
+   CONTENEDOR
+========================= */
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+/* =========================
+   TITULOS
+========================= */
+
+.h1-inicio {
+  font-size: 3.5rem;
+  margin-bottom: 1rem;
+
+  color: #ffffff;
+
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+}
+
+.p-inicio {
+  max-width: 800px;
+
+  margin: 0 auto 3rem;
+
+  font-size: 1.4rem;
+  line-height: 1.6;
+
+  color: #f5f5f5;
+
+  text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.6);
+}
+
+/* =========================
+   GRID DE TARJETAS
+========================= */
+
+.sections-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 2rem;
+}
+
+/* =========================
+   TARJETAS
+========================= */
+
+.section-card {
+  background: rgba(255, 255, 255, 0.97);
+
+  border-radius: 18px;
+
+  padding: 2.5rem;
+
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+
+  border: 2px solid transparent;
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.section-card:hover {
+  transform: translateY(-8px);
+
+  border-color: #4fc3f7;
+
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
+}
+
+/* =========================
+   ICONOS
+========================= */
+
+.section-icon {
+  font-size: 3.5rem;
+  margin-bottom: 1rem;
+}
+
+/* =========================
+   TEXTO TARJETAS
+========================= */
+
+.section-card h2 {
+  margin-bottom: 1rem;
+
+  font-size: 1.8rem;
+
+  color: #1976d2;
+}
+
+.section-card p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+
+  color: #333333;
+}
+
+/* =========================
+   BOTÓN
+========================= */
+
+.toggle-btn {
+  margin-top: 1.5rem;
+
+  background: linear-gradient(45deg, #4fc3f7, #8e24aa);
+
+  color: #ffffff;
+
+  border: none;
+
+  padding: 0.9rem 1.6rem;
+
+  border-radius: 30px;
+
+  cursor: pointer;
+
+  font-size: 1rem;
+  font-weight: 600;
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+
+  box-shadow: 0 4px 15px rgba(79, 195, 247, 0.3);
+}
+
+.toggle-btn:hover {
+  transform: scale(1.05);
+
+  box-shadow: 0 6px 20px rgba(79, 195, 247, 0.45);
+}
+
+/* =========================
+   DETALLES
+========================= */
+
+.details {
+  display: none;
+
+  margin-top: 1.5rem;
+
+  padding: 1.5rem;
+
+  background: #f8f9fa;
+
+  border-left: 4px solid #8e24aa;
+
+  border-radius: 12px;
+
+  opacity: 0;
+
+  transform: translateY(-10px);
+
+  transition:
+    opacity 0.4s ease,
+    transform 0.4s ease;
+}
+
+.details.show {
+  display: block;
+
+  opacity: 1;
+
+  transform: translateY(0);
+}
+
+/* =========================
+   TESTIMONIOS
+========================= */
+
+.testimonios {
+  padding: 5rem 2rem;
+
+  text-align: center;
+
+  background: linear-gradient(135deg, #e3f2fd, #fce4ec);
+}
+
+.testimonios h2 {
+  margin-bottom: 3rem;
+
+  font-size: 2.2rem;
+
+  color: #003366;
+}
+
+/* =========================
+   CARRUSEL
+========================= */
+
+.carrusel {
+  position: relative;
+
+  max-width: 700px;
+
+  margin: 0 auto;
+
+  overflow: hidden;
+}
+
+/* =========================
+   TESTIMONIO
+========================= */
+
+.testimonial {
+  display: none;
+
+  background: #ffffff;
+
+  padding: 2rem;
+
+  border-radius: 18px;
+
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+.testimonial.active {
+  display: block;
+}
+
+/* =========================
+   IMAGEN TESTIMONIO
+========================= */
+
+.testimonial img {
+  width: 90px;
+  height: 90px;
+
+  object-fit: cover;
+
+  border-radius: 50%;
+
+  margin-bottom: 1rem;
+}
+
+/* =========================
+   TEXTO TESTIMONIO
+========================= */
+
+.testimonial p {
+  color: #555555;
+
+  font-size: 1.1rem;
+  line-height: 1.8;
+
+  font-style: italic;
+
+  animation: slideDown 0.5s ease;
+}
+
+.testimonial h4 {
+  margin-top: 1.5rem;
+
+  color: #1976d2;
+
+  font-size: 1rem;
+}
+
+/* =========================
+   CONTROLES
+========================= */
+
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+
+  margin-top: 2rem;
+}
+
+.controls button {
+  background: #1976d2;
+
+  color: #ffffff;
+
+  border: none;
+
+  padding: 0.8rem 1.5rem;
+
+  border-radius: 30px;
+
+  cursor: pointer;
+
+  font-size: 1rem;
+
+  transition:
+    background 0.3s ease,
+    transform 0.3s ease;
+}
+
+.controls button:hover {
+  background: #1257a1;
+
+  transform: translateY(-2px);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 992px) {
+
+  .sections-grid {
+    grid-template-columns: 1fr;
+  }
+
+}
+
+@media (max-width: 768px) {
+
+  .inicio-overlay {
+    padding: 3rem 1.5rem;
+  }
+
+  .h1-inicio {
+    font-size: 2.5rem;
+  }
+
+  .p-inicio {
+    font-size: 1.1rem;
+  }
+
+  .section-card {
+    padding: 2rem;
+  }
+
+  .section-icon {
+    font-size: 3rem;
+  }
+
+  .section-card h2 {
+    font-size: 1.5rem;
+  }
+
+  .testimonial {
+    padding: 1.5rem;
+  }
+
+  .testimonial img {
+    width: 70px;
+    height: 70px;
+  }
+
+  .testimonial p {
+    font-size: 1rem;
+  }
+
+  .controls {
+    flex-direction: column;
+  }
+
+  .controls button {
+    width: 100%;
+  }
+
+}
+
+/* =========================
+   ANIMACIÓN
+========================= */
+
+@keyframes slideDown {
+
+  from {
+
+    opacity:0;
+
+    transform:
+      translateY(-10px);
+
+  }
+
+  to {
+
+    opacity:1;
+
+    transform:
+      translateY(0);
+
+  }
+
+}
+
+/* =========================
+   SCROLL REVEAL
+========================= */
+
+.reveal {
+
+  opacity:0;
+
+  transform:
+    translateY(60px);
+
+  transition:
+    opacity .9s ease,
+    transform .9s ease;
+}
+
+.reveal.active {
+
+  opacity:1;
+
+  transform:
+    translateY(0);
+
+}
+
+
+/* =========================
+   LOADER PREMIUM
+========================= */
+
+#loader {
+
+  position:fixed;
+
+  top:0;
+
+  left:0;
+
+  width:100%;
+
+  height:100%;
+
+  background:
+
+    linear-gradient(
+      135deg,
+      #003366,
+      #0A2A43
+    );
+
+  display:flex;
+
+  justify-content:center;
+
+  align-items:center;
+
+  z-index:99999;
+
+  transition:
+    opacity .8s ease,
+    visibility .8s ease;
+
+}
+
+/* OCULTAR */
+
+#loader.hidden {
+
+  opacity:0;
+
+  visibility:hidden;
+
+}
+
+/* CONTENIDO */
+
+.loader-content {
+
+  text-align:center;
+
+  color:white;
+
+}
+
+/* LOGO */
+
+.loader-logo {
+
+  width:120px;
+
+  margin-bottom:20px;
+
+  animation:
+    pulse 1.8s infinite;
+
+}
+
+/* TEXTO */
+
+.loader-content h2 {
+
+  margin-bottom:25px;
+
+  font-size:2rem;
+
+}
+
+/* SPINNER */
+
+.spinner {
+
+  width:55px;
+
+  height:55px;
+
+  margin:auto;
+
+  border:
+
+    5px solid
+    rgba(255,255,255,.25);
+
+  border-top:
+    5px solid #4FC3F7;
+
+  border-radius:50%;
+
+  animation:
+    spin 1s linear infinite;
+
+}
+
+/* ANIMACIONES */
+
+@keyframes spin {
+
+  from {
+
+    transform:
+      rotate(0deg);
+
+  }
+
+  to {
+
+    transform:
+      rotate(360deg);
+
+  }
+
+}
+
+@keyframes pulse {
+
+  0% {
+
+    transform:
+      scale(1);
+
+  }
+
+  50% {
+
+    transform:
+      scale(1.08);
+
+  }
+
+  100% {
+
+    transform:
+      scale(1);
+
+  }
+
+}

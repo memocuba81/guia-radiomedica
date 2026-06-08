@@ -1,0 +1,260 @@
+{
+  "nav_inicio":"🏠 Inicio",
+
+  "nav_equipos":"🔬 Equipos Médicos",
+
+  "nav_tratamientos":"🎯 Tratamientos",
+
+  "nav_cancer":"📋 Tipos de Cáncer",
+
+  "nav_contacto":"📞 Contacto",
+
+  "idioma":"🌐 Idioma ▾",
+
+"footer_slogan":"Guía clara y cercana para pacientes",
+
+"footer_recursos":"Recursos y Extras",
+
+"footer_blog":"Blog",
+
+"footer_testimonios":"Testimonios",
+
+"footer_descargas":"Descargas",
+
+"footer_legal":"Información Legal",
+
+"footer_aviso":"Aviso Legal",
+
+"footer_privacidad":"Política de Privacidad",
+
+"footer_faq":"Preguntas Frecuentes",
+
+"footer_faq1":"¿Qué es la radioterapia?",
+
+"footer_faq2":"¿Qué esperar el primer día?",
+
+"footer_copy":"© 2025 Guía RadioMédica. Todos los derechos reservados",
+
+"inicio_titulo":"Bienvenido a la Guía RadioMédica",
+
+"inicio_subtitulo": "Descubre los diferentes tipos de técnicas en el campo de la radiología y accede a recursos por provincia",
+
+"card_radio_titulo":"Radioterapia",
+
+"card_radio_desc":"Tratamiento con radiación para combatir el cáncer.",
+
+"card_radio_detalle":"La radioterapia utiliza rayos X o protones para destruir células cancerosas.",
+
+"card_imagen_titulo":"Imagen Médica",
+
+"card_imagen_desc":"Técnicas como TAC, resonancia o ecografía.",
+
+"card_imagen_detalle":"Se utilizan para diagnosticar enfermedades mediante imágenes internas del cuerpo.",
+
+"card_nuclear_titulo":"Medicina Nuclear",
+
+"card_nuclear_desc":"Uso de isótopos para diagnóstico o terapia.",
+
+"card_nuclear_detalle":"Utiliza material radiactivo para ver cómo funciona un órgano o tratar ciertas enfermedades.",
+
+"ver_mas":"Ver más",
+
+"testimonios_titulo":"Experiencias de nuestros pacientes",
+
+"testimonio1":"La atención fue increíble, los técnicos me explicaron todo el proceso con mucho detalle.",
+
+"testimonio2":"Nunca pensé que la Medicina Nuclear sería tan llevadera. Me sentí apoyada en todo momento.",
+
+"testimonio3":"Gracias al equipo médico, entendí todo sobre mi tratamiento y me sentí mucho más tranquilo.",
+
+"testimonio4":"Muchas veces los pacientes llegan con incertidumbre sobre los procedimientos.",
+
+"testimonio5":"Esta página es un recurso valioso para quienes están iniciando un tratamiento de radioterapia.",
+
+"testimonio6":"Esta web me ayudó a entender lo que vendría y saber qué esperar en cada etapa.",
+
+"btn_anterior":"◀ Anterior",
+
+"btn_siguiente":"Siguiente ▶",
+
+"equipos_titulo":"Equipos Médicos en Radiología y Medicina Nuclear",
+
+"equipos_explora":"Explora los Equipos Médicos",
+
+"equipos_buscar":"Buscar un equipo...",
+
+"equipos_radio":"Radioterapia",
+
+"equipos_imagen":"Imagen Médica",
+
+"equipos_nuclear":"Medicina Nuclear",
+
+"acelerador_titulo":"Acelerador Lineal",
+
+"acelerador_desc":"Utilizado para tratamientos de radioterapia de alta precisión.",
+
+"braqui_titulo":"Sistema de Braquiterapia",
+
+"braqui_desc":"Permite administrar radiación interna para tumores específicos.",
+
+"mas_info":"Más Información",
+
+"rm_titulo":"Resonancia Magnética",
+
+"rm_desc":"Genera imágenes detalladas mediante campos magnéticos.",
+
+"tac_titulo":"Tomografía Computarizada (TAC)",
+
+"tac_desc":"Permite obtener imágenes 3D del cuerpo humano.",
+
+"gamma_titulo":"Gamma Cámara",
+
+"gamma_desc":"Detecta radiación emitida por radioisótopos para diagnóstico preciso.",
+
+"pet_titulo":"PET-CT",
+
+"pet_desc":"Combina tomografía y emisión de positrones para estudios avanzados.",
+
+"tratamientos_onco":"Tratamientos Oncológicos",
+
+"trat_radio_titulo":"Radioterapia",
+
+"trat_radio_desc":"Uso de radiación para destruir células cancerosas con precisión.",
+
+"quimio_titulo":"Quimioterapia",
+
+"quimio_desc":"Uso de medicamentos que destruyen células de rápido crecimiento.",
+
+"inmuno_titulo":"Inmunoterapia",
+
+"inmuno_desc":"Estimula el sistema inmunológico para combatir el cáncer.",
+
+"dirigida_titulo":"Terapia Dirigida",
+
+"dirigida_desc":"Ataca características específicas de las células cancerosas.",
+
+"braqui_trat_titulo":"Braquiterapia",
+
+"braqui_trat_desc":"Coloca fuentes de radiación dentro o cerca de un tumor.",
+
+"trat_imagen":"Tratamientos de Imagen Médica",
+
+"radio_titulo":"Radiografía",
+
+"radio_desc":"Rayos X para estructuras óseas y tejidos blandos.",
+
+"tac_trat_titulo":"Tomografía Computarizada (TAC)",
+
+"tac_trat_desc":"Imágenes detalladas del interior del cuerpo.",
+
+"rm_trat_titulo":"Resonancia Magnética (RM)",
+
+"rm_trat_desc":"Imágenes con campos magnéticos y ondas de radio.",
+
+"eco_titulo":"Ecografía",
+
+"eco_desc":"Ultrasonido para visualizar órganos internos.",
+
+"nuclear_trat_titulo":"Medicina Nuclear",
+
+"nuclear_trat_desc":"Radioisótopos para imágenes funcionales.",
+
+"hormono_titulo":"Hormonoterapia",
+"hormono_desc":"Bloquea o modifica hormonas relacionadas con tumores.",
+
+"cirugia_titulo":"Cirugía Oncológica",
+"cirugia_desc":"Extirpación quirúrgica de tumores cancerosos.",
+
+"medula_titulo":"Trasplante de Médula Ósea",
+"medula_desc":"Tratamiento usado en leucemias y linfomas.",
+
+"pet_trat_titulo":"PET-CT",
+"pet_trat_desc":"Combina PET y TAC para estudios metabólicos.",
+
+"mamo_titulo":"Mamografía",
+"mamo_desc":"Radiografía especializada para estudio mamario.",
+
+"fluoro_titulo":"Fluoroscopia",
+"fluoro_desc":"Imágenes radiológicas en tiempo real.",
+
+"cancer_hero_titulo":"Tipos de Cáncer",
+"cancer_hero_desc":"Información educativa sobre los tipos de cáncer más frecuentes y sus tratamientos.",
+
+"mama_titulo":"Cáncer de Mama",
+"mama_desc":"Se origina en las células del tejido mamario.",
+
+"pulmon_titulo":"Cáncer de Pulmón",
+"pulmon_desc":"Crecimiento descontrolado de células pulmonares.",
+
+"prostata_titulo":"Cáncer de Próstata",
+"prostata_desc":"Afecta la glándula prostática.",
+
+"colorrectal_titulo":"Cáncer Colorrectal",
+"colorrectal_desc":"Afecta el colon o el recto.",
+
+"leucemia_titulo":"Leucemia",
+"leucemia_desc":"Cáncer de tejidos productores de sangre.",
+
+"linfoma_titulo":"Linfoma",
+"linfoma_desc":"Afecta sistema linfático y defensas.",
+
+"contacto_hero_titulo":"Contacto",
+
+"contacto_hero_desc":"Estamos aquí para ayudarte y resolver tus dudas sobre radiología y tratamientos.",
+
+"correo_titulo":"Correo Electrónico",
+
+"telefono_titulo":"Teléfono",
+
+"ubicacion_titulo":"Ubicación",
+
+"ubicacion_desc":"Vigo, Galicia — España",
+
+"horario_titulo":"Horario",
+
+"horario_desc":"Lunes a Viernes 08:00 — 18:00",
+
+"form_titulo":"Envíanos un mensaje",
+
+"nombre_label":"Nombre",
+
+"nombre_placeholder":"Tu nombre",
+
+"email_label":"Correo electrónico",
+
+"email_placeholder":"correo@ejemplo.com",
+
+"asunto_label":"Asunto",
+
+"asunto_placeholder":"Motivo del mensaje",
+
+"mensaje_label":"Mensaje",
+
+"mensaje_placeholder":"Escribe tu mensaje...",
+
+"btn_enviar":"Enviar Mensaje",
+
+"centros_titulo":"Centros Médicos de Galicia",
+
+"centros_desc":"Hospitales públicos gallegos con servicios de Radiología, Radioterapia y Medicina Nuclear.",
+
+"sitio_oficial":"Sitio Oficial",
+
+"faq_titulo":"Preguntas Frecuentes",
+
+"faq1_q":"¿Cómo puedo obtener información sobre un tratamiento?",
+
+"faq1_a":"Puedes consultar nuestras secciones educativas o enviarnos un mensaje mediante el formulario de contacto.",
+
+"faq2_q":"¿La información sustituye una consulta médica?",
+
+"faq2_a":"No. Esta plataforma tiene un propósito educativo e informativo.",
+
+"faq3_q":"¿Qué tipos de estudios se explican en la web?",
+
+"faq3_a":"Radiografía, TAC, Resonancia, Medicina Nuclear, PET-CT, Radioterapia y más."
+
+
+
+
+}

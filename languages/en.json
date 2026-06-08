@@ -1,0 +1,258 @@
+{
+  "nav_inicio":"🏠 Home",
+
+  "nav_equipos":"🔬 Medical Equipment",
+
+  "nav_tratamientos":"🎯 Treatments",
+
+  "nav_cancer":"📋 Cancer Types",
+
+  "nav_contacto":"📞 Contact",
+
+  "idioma":"🌐 Language ▾",
+
+  "footer_slogan":"Clear and patient-friendly guide",
+
+"footer_recursos":"Resources & Extras",
+
+"footer_blog":"Blog",
+
+"footer_testimonios":"Testimonials",
+
+"footer_descargas":"Downloads",
+
+"footer_legal":"Legal Information",
+
+"footer_aviso":"Legal Notice",
+
+"footer_privacidad":"Privacy Policy",
+
+"footer_faq":"Frequently Asked Questions",
+
+"footer_faq1":"What is radiotherapy?",
+
+"footer_faq2":"What should I expect on the first day?",
+
+"footer_copy":"© 2025 RadioMedical Guide. All rights reserved",
+
+"inicio_titulo":"Welcome to the RadioMedical Guide",
+
+"inicio_subtitulo": "Discover the different types of techniques in the field of radiology and access resources by province.",
+
+"card_radio_titulo":"Radiotherapy",
+
+"card_radio_desc":"Radiation treatment used to fight cancer.",
+
+"card_radio_detalle":"Radiotherapy uses X-rays or protons to destroy cancer cells.",
+
+"card_imagen_titulo":"Medical Imaging",
+
+"card_imagen_desc":"Techniques such as CT, MRI or ultrasound.",
+
+"card_imagen_detalle":"Used to diagnose diseases through internal body imaging.",
+
+"card_nuclear_titulo":"Nuclear Medicine",
+
+"card_nuclear_desc":"Use of isotopes for diagnosis or therapy.",
+
+"card_nuclear_detalle":"Uses radioactive material to study organ function or treat diseases.",
+
+"ver_mas":"See more",
+
+"testimonios_titulo":"Our Patients' Experiences",
+
+"testimonio1":"The care was amazing, the technicians explained the entire process in great detail.",
+
+"testimonio2":"I never thought Nuclear Medicine would be so manageable. I felt supported at all times.",
+
+"testimonio3":"Thanks to the medical team, I understood everything about my treatment and felt much calmer.",
+
+"testimonio4":"Patients often arrive with uncertainty about medical procedures.",
+
+"testimonio5":"This website is a valuable resource for people beginning radiotherapy treatment.",
+
+"testimonio6":"This website helped me understand what was coming and what to expect.",
+
+"btn_anterior":"◀ Previous",
+
+"btn_siguiente":"Next ▶",
+
+"equipos_titulo":"Medical Equipment in Radiology and Nuclear Medicine",
+
+"equipos_explora":"Explore Medical Equipment",
+
+"equipos_buscar":"Search equipment...",
+
+"equipos_radio":"Radiotherapy",
+
+"equipos_imagen":"Medical Imaging",
+
+"equipos_nuclear":"Nuclear Medicine",
+
+"acelerador_titulo":"Linear Accelerator",
+
+"acelerador_desc":"Used for highly precise radiotherapy treatments.",
+
+"braqui_titulo":"Brachytherapy System",
+
+"braqui_desc":"Allows internal radiation delivery for specific tumors.",
+
+"mas_info":"More Information",
+
+"rm_titulo":"Magnetic Resonance Imaging",
+
+"rm_desc":"Generates detailed images of organs and tissues using magnetic fields.",
+
+"tac_titulo":"Computed Tomography (CT)",
+
+"tac_desc":"Provides 3D images of the human body.",
+
+"gamma_titulo":"Gamma Camera",
+
+"gamma_desc":"Detects radiation emitted by radioisotopes for accurate diagnosis.",
+
+"pet_titulo":"PET-CT",
+
+"pet_desc":"Combines tomography and positron emission for advanced studies.",
+
+"tratamientos_onco":"Oncological Treatments",
+
+"trat_radio_titulo":"Radiotherapy",
+
+"trat_radio_desc":"Radiation treatment used to destroy cancer cells.",
+
+"quimio_titulo":"Chemotherapy",
+
+"quimio_desc":"Uses medicines that destroy fast-growing cells.",
+
+"inmuno_titulo":"Immunotherapy",
+
+"inmuno_desc":"Stimulates the immune system to fight cancer.",
+
+"dirigida_titulo":"Targeted Therapy",
+
+"dirigida_desc":"Targets specific characteristics of cancer cells.",
+
+"braqui_trat_titulo":"Brachytherapy",
+
+"braqui_trat_desc":"Places radiation sources inside or near a tumor.",
+
+"trat_imagen":"Medical Imaging Treatments",
+
+"radio_titulo":"Radiography",
+
+"radio_desc":"X-rays for bones and soft tissues.",
+
+"tac_trat_titulo":"Computed Tomography (CT)",
+
+"tac_trat_desc":"Detailed images of the body's interior.",
+
+"rm_trat_titulo":"Magnetic Resonance Imaging (MRI)",
+
+"rm_trat_desc":"Images using magnetic fields and radio waves.",
+
+"eco_titulo":"Ultrasound",
+
+"eco_desc":"Ultrasound for viewing internal organs.",
+
+"nuclear_trat_titulo":"Nuclear Medicine",
+
+"nuclear_trat_desc":"Radioisotopes for functional imaging.",
+
+"hormono_titulo":"Hormone Therapy",
+"hormono_desc":"Blocks or modifies hormones linked to tumors.",
+
+"cirugia_titulo":"Oncologic Surgery",
+"cirugia_desc":"Surgical removal of cancer tumors.",
+
+"medula_titulo":"Bone Marrow Transplant",
+"medula_desc":"Treatment used in leukemias and lymphomas.",
+
+"pet_trat_titulo":"PET-CT",
+"pet_trat_desc":"Combines PET and CT for metabolic studies.",
+
+"mamo_titulo":"Mammography",
+"mamo_desc":"Specialized breast radiography.",
+
+"fluoro_titulo":"Fluoroscopy",
+"fluoro_desc":"Real-time radiological imaging.",
+
+"cancer_hero_titulo":"Types of Cancer",
+"cancer_hero_desc":"Educational information about the most common types of cancer and their treatments.",
+
+"mama_titulo":"Breast Cancer",
+"mama_desc":"Originates in breast tissue cells.",
+
+"pulmon_titulo":"Lung Cancer",
+"pulmon_desc":"Uncontrolled growth of lung cells.",
+
+"prostata_titulo":"Prostate Cancer",
+"prostata_desc":"Affects the prostate gland.",
+
+"colorrectal_titulo":"Colorectal Cancer",
+"colorrectal_desc":"Affects the colon or rectum.",
+
+"leucemia_titulo":"Leukemia",
+"leucemia_desc":"Cancer affecting blood-producing tissues.",
+
+"linfoma_titulo":"Lymphoma",
+"linfoma_desc":"Affects lymphatic system and defenses.",
+
+"contacto_hero_titulo":"Contact",
+
+"contacto_hero_desc":"We are here to help you and answer your questions about radiology and treatments.",
+
+"correo_titulo":"Email",
+
+"telefono_titulo":"Phone",
+
+"ubicacion_titulo":"Location",
+
+"ubicacion_desc":"Vigo, Galicia — Spain",
+
+"horario_titulo":"Schedule",
+
+"horario_desc":"Monday to Friday 08:00 — 18:00",
+
+"form_titulo":"Send us a message",
+
+"nombre_label":"Name",
+
+"nombre_placeholder":"Your name",
+
+"email_label":"Email",
+
+"email_placeholder":"email@example.com",
+
+"asunto_label":"Subject",
+
+"asunto_placeholder":"Reason for your message",
+
+"mensaje_label":"Message",
+
+"mensaje_placeholder":"Write your message...",
+
+"btn_enviar":"Send Message",
+
+"centros_titulo":"Medical Centers of Galicia",
+
+"centros_desc":"Public Galician hospitals with Radiology, Radiotherapy and Nuclear Medicine services.",
+
+"sitio_oficial":"Official Site",
+
+"faq_titulo":"Frequently Asked Questions",
+
+"faq1_q":"How can I get information about a treatment?",
+
+"faq1_a":"You can consult our educational sections or send us a message through the contact form.",
+
+"faq2_q":"Does this information replace medical consultation?",
+
+"faq2_a":"No. This platform has an educational and informative purpose.",
+
+"faq3_q":"What types of studies are explained on the website?",
+
+"faq3_a":"Radiography, CT, MRI, Nuclear Medicine, PET-CT, Radiotherapy and more."
+
+
+}
