@@ -198,6 +198,24 @@
 "linfoma_titulo":"Linfoma",
 "linfoma_desc":"Afecta sistema linfático y defensas.",
 
+"vejiga_titulo":"Cáncer de Vejiga",
+"vejiga_desc":"Se desarrolla en los tejidos de la vejiga urinaria. Puede provocar sangre en la orina y cambios al orinar.",
+
+"piel_titulo":"Cáncer de Piel",
+"piel_desc":"Es uno de los cánceres más frecuentes. Suele relacionarse con la exposición solar excesiva.",
+
+"estomago_titulo":"Cáncer de Estómago",
+"estomago_desc":"Se origina en el revestimiento del estómago. Puede causar dolor abdominal y pérdida de peso.",
+
+"tiroides_titulo":"Cáncer de Tiroides",
+"tiroides_desc":"Afecta la glándula tiroides. Suele tener un buen pronóstico cuando se detecta precozmente.",
+
+"riñon_titulo":"Cáncer de Riñón",
+"riñon_desc":"Se desarrolla en los tejidos renales. Puede detectarse mediante ecografía, TAC o resonancia.",
+
+"cerebral_titulo":"Tumores Cerebrales",
+"cerebral_desc":"Son tumores que se desarrollan en el cerebro o sistema nervioso central. Requieren diagnóstico por imagen especializado.",
+
 "contacto_hero_titulo":"Contacto",
 
 "contacto_hero_desc":"Estamos aquí para ayudarte y resolver tus dudas sobre radiología y tratamientos.",
@@ -241,17 +259,11 @@
 "sitio_oficial":"Sitio Oficial",
 
 "faq_titulo":"Preguntas Frecuentes",
-
 "faq1_q":"¿Cómo puedo obtener información sobre un tratamiento?",
-
 "faq1_a":"Puedes consultar nuestras secciones educativas o enviarnos un mensaje mediante el formulario de contacto.",
-
 "faq2_q":"¿La información sustituye una consulta médica?",
-
 "faq2_a":"No. Esta plataforma tiene un propósito educativo e informativo.",
-
 "faq3_q":"¿Qué tipos de estudios se explican en la web?",
-
 "faq3_a":"Radiografía, TAC, Resonancia, Medicina Nuclear, PET-CT, Radioterapia y más."
 
 

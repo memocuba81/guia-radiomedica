@@ -198,6 +198,24 @@
 "linfoma_titulo":"Lymphoma",
 "linfoma_desc":"Affects lymphatic system and defenses.",
 
+"vejiga_titulo":"Bladder Cancer",
+"vejiga_desc":"Develops in the tissues of the urinary bladder. It may cause blood in the urine and changes in urination.",
+
+"piel_titulo":"Skin Cancer",
+"piel_desc":"It is one of the most common cancers. It is often related to excessive sun exposure.",
+
+"estomago_titulo":"Stomach Cancer",
+"estomago_desc":"Originates in the lining of the stomach. It may cause abdominal pain and weight loss.",
+
+"tiroides_titulo":"Thyroid Cancer",
+"tiroides_desc":"Affects the thyroid gland. It usually has a good prognosis when detected early.",
+
+"riñon_titulo":"Kidney Cancer",
+"riñon_desc":"Develops in kidney tissues. It can be detected through ultrasound, CT or MRI.",
+
+"cerebral_titulo":"Brain Tumors",
+"cerebral_desc":"These tumors develop in the brain or central nervous system. They require specialized imaging diagnosis.",
+
 "contacto_hero_titulo":"Contact",
 
 "contacto_hero_desc":"We are here to help you and answer your questions about radiology and treatments.",
